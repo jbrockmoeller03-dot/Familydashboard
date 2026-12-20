@@ -17,6 +17,12 @@ for directory in [UPLOAD_DIR, PREVIEW_DIR, DEFAULT_IMAGE_DIR]:
 DISPLAY_WIDTH = 480
 DISPLAY_HEIGHT = 800
 
+# Benutzer, welche Fotos hochladen
+USER_LIST = [
+    "Jarne",
+    "Mare"
+]
+
 # True zum testen
 MOCK_DISPLAY = True
 
@@ -58,4 +64,12 @@ WEB_PORT = 5000
 # Trage hier später deine iCal / Google-Kalender Links ein
 ICAL_URLS = [
     # "https://calendar.google.com/calendar/ical/.../basic.ics"
+]
+
+# Google Drive Ordner
+DRIVE_FOLDERS = [
+    #0 Gallerie
+    "https://drive.google.com/drive/folders/1wNYTDT73jtd1nQMSryF8jSqSHnKeinIm?usp=drive_link",
+    #1 Uploads
+    "https://drive.google.com/drive/folders/1pRlbeY9_04FBIkh5wY2x2yXEGqnelb5m?usp=drive_link"
 ]
