@@ -5,6 +5,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 UPLOAD_DIR = os.path.join(BASE_DIR, "static", "uploads")
 PREVIEW_DIR = os.path.join(BASE_DIR, "static", "previews")
 DEFAULT_IMAGE_DIR = os.path.join(BASE_DIR, "static", "default_photos")
+CALENDAR_DIR = os.path.join(BASE_DIR,"static","calendar")
 
 # Ordner automatisch anlegen, falls sie noch nicht existieren
 for directory in [UPLOAD_DIR, PREVIEW_DIR, DEFAULT_IMAGE_DIR]:
@@ -40,8 +41,8 @@ PALETTE_7COLOR = [
 # -------------------------------------------------------------
 # Zeit- & Zeitplan-Einstellungen
 # -------------------------------------------------------------
-NIGHT_MODE_START_HOUR = 23  # Ruhemodus startet um 23:00 Uhr
-NIGHT_MODE_END_HOUR = 6     # Ruhemodus endet um 06:00 Uhr
+NIGHT_MODE_START_HOUR = 23  
+NIGHT_MODE_END_HOUR = 6     
 
 BUTTON_TIMEOUT_SECONDS = 60
 
