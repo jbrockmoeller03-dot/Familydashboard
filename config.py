@@ -23,6 +23,9 @@ USER_LIST = [
     "Jarne",
     "Mare"
 ]
+# Längen- und Breitengrad der Heimatstadt
+LAT = 53,12
+LON = 13,50
 
 # True zum testen
 MOCK_DISPLAY = True

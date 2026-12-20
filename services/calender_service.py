@@ -48,7 +48,7 @@ class CalenderService:
                 ics_starttime = ics_start.time()
 
 
-                raw_ics_end = event.get("DEND")
+                raw_ics_end = event.get("DTEND")
                 if not raw_ics_end:
                     continue
                 ics_end = raw_ics_end.dt
