@@ -18,6 +18,12 @@ for directory in [UPLOAD_DIR, PREVIEW_DIR, DEFAULT_IMAGE_DIR]:
 DISPLAY_WIDTH = 480
 DISPLAY_HEIGHT = 800
 
+# Benutzer, welche Fotos hochladen
+USER_LIST = [
+    "Jarne",
+    "Mare"
+]
+
 # True zum testen
 MOCK_DISPLAY = True
 
