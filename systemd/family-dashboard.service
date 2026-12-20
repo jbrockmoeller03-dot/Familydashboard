@@ -1,0 +1,16 @@
+[Unit]
+Description=Family Dashboard E-Ink Service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/familydashboard
+ExecStart=/home/pi/familydashboard/venv/bin/python /home/pi/familydashboard/main.py
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
